@@ -62,3 +62,4 @@ Set the backup folder to a separate drive on the first run and leave the default
 Kashoo Desktop Sync is an independent desktop utility and is not affiliated with or endorsed by Kashoo. Kashoo is a trademark of its respective owner. Behaviour and available options may differ between product versions.
 
 <!-- m:208e329b3c -->
+
